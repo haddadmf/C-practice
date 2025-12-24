@@ -2,7 +2,7 @@
 CC = gcc
 
 # compiler flags (warnings)
-CFLAGS = -Wall -Wextra -gcc
+CFLAGS = -Wall -Wextra -g -Iinclude
 
 # output executable name
 TARGET = program

@@ -1,8 +1,15 @@
 #ifndef UTILS_H
 #define UTILS_H
 
-int *create_array(int n);
+typedef struct 
+{
+    int *data;
+    int length;
+} IntArray;
 
-void print_array(int *arr, int n);
+IntArray create_array(int n);
+
+void print_array(const IntArray *arr);
+void free_array(IntArray *arr);
 
 #endif

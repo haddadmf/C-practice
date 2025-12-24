@@ -16,21 +16,21 @@ int main(int argc, char *argv[])
     int n = atoi(argv[1]);
 
     // calls create_array passing n, the desired size of the array
-    int *arr = create_array(n);
+    IntArray arr = create_array(n);
 
     // checks to make sure arr points to the front of the array
     // and not nothing
-    if(arr == NULL)
+    if(arr.data == NULL)
     {
         printf("Memory allocation failed\n");
         return 1;
     }
 
     // prints the array, passing the pointer arr and the size
-    print_array(arr, n);
+    print_array(&arr);
 
     // frees arr from heap
-    free(arr);
+    free(&arr);
 
     // return 0 exits the function after success
     return(0);
